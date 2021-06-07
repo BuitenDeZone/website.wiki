@@ -1,0 +1,1 @@
+Colaboratie voor wat eerst te doen als je begint met Destiny 2
